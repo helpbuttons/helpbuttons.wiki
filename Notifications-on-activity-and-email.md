@@ -43,4 +43,8 @@ Notifications on activity:
 ### Direct mails: 
 * on first signup
 * on recovering account
-* on mention on post comment
+* on mention on post comment (@NewPostComment)
+
+### Daily resume emails:
+* @NewButton if button has any tag that any user is following
+* @NewPost any user that is following the button
